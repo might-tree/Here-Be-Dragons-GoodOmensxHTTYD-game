@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0949241a3d7a9a74c91d5a239a942338, type: 3}
+  m_Name: CastConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GoodOmens.CastConfig
+  defaultIdle: {fileID: 0}
+  defaultWalk: {fileID: 0}
+  defaultRun: {fileID: 0}
+  walkClipSpeed: 1.6
+  runClipSpeed: 5.5
+  cast:
+  - id: aziraphale
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: crowley
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: hiccup
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: astrid
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: fishlegs
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: snotlout
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: ruffnut
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: tuffnut
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: valka
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: toothless
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: stormfly
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: meatlug
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: hookfang
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: barfbelch
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: cloudjumper
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: terror
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: viking
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: hastur
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: beelzebub
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: michael
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: uriel
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: metatron
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: shax
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: eric
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: grimmel
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: drago
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: soldier
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: gronckle
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: nadder
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: raider
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: thrall
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: deathgripper
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: reddeath
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: bewilderbeast
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: snake
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
+  - id: bentley
+    model: {fileID: 0}
+    height: 0
+    rotationOffset: {x: 0, y: 0, z: 0}
+    idle: {fileID: 0}
+    walk: {fileID: 0}
+    run: {fileID: 0}
